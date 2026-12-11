@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tai: reconocimiento facial desde la ficha del MDC | San Andreas Department of Justice</title>
-  <meta name="description" content="Tai lee la Ficha Gubernamental del MDC y escribe los cuatro mensajes del reconocimiento facial y el Informe TI. Descarga para Windows 10 y 11 y para Linux.">
+  <meta name="description" content="Tai lee la ficha del MDC de GTAHUB, prepara los cuatro mensajes de rol y guarda el Informe TI y la solicitud de busca y captura en dos PDF. Para Windows y Linux.">
   <link rel="icon" href="favicon.ico">
   <link rel="apple-touch-icon" href="img/tai.png">
   <link rel="stylesheet" href="estilo.css">
@@ -31,6 +31,7 @@
         <li><a href="#que-es">Qué es Tai</a></li>
         <li><a href="#como-se-usa">Cómo se usa</a></li>
         <li><a href="#informe">Informe TI</a></li>
+        <li><a href="#busca-y-captura">Busca y captura</a></li>
         <li><a href="#instalar">Instalación</a></li>
         <li><a href="#seguridad">Seguridad</a></li>
         <li><a href="#preguntas">Preguntas frecuentes</a></li>
@@ -47,18 +48,18 @@
             <img src="img/tai.png" alt="" width="56" height="56">
             <h1>Tai</h1>
           </div>
-          <p class="portada-resumen">Lee la Ficha Gubernamental del MDC y escribe por ti los cuatro mensajes del reconocimiento facial y el Informe TI.</p>
+          <p class="portada-resumen">Tai lee la Ficha Gubernamental del MDC y prepara los cuatro mensajes de rol, el Informe TI y, si la necesitas, la solicitud de busca y captura.</p>
           <p>Pega una captura de la ficha, revisa los datos y copia. Funciona sin conexión, no pide ninguna cuenta y no instala nada más en el ordenador.</p>
         </div>
 
         <div class="descarga" id="descargar">
           <h2>Descargar Tai</h2>
-          <a class="boton" href="https://github.com/SX110903/facesdk/releases/latest/download/Tai-win-Setup.exe">Descargar para Windows</a>
-          <p class="descarga-detalle">Versión <span data-version>2.0.1</span>, publicada el <span data-fecha>11 de diciembre de 2026</span>. Para Windows 10 y 11. Ocupa <span data-tamano>42 MB</span>.</p>
+          <a class="boton" data-download="Tai-win-Setup.exe" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai-win-Setup.exe">Descargar para Windows</a>
+          <p class="descarga-detalle">Versión <span data-version>2.1.0</span>, publicada el <span data-fecha>11 de diciembre de 2026</span>. Para Windows 10 y 11. Ocupa <span data-tamano>40 MB</span>.</p>
           <p>Se instala solo para tu usuario, sin pedir permisos de administrador, y se actualiza sola.</p>
           <ul class="descarga-otras">
-            <li><a href="https://github.com/SX110903/facesdk/releases/latest/download/Tai-win-Portable.zip">Versión portable para Windows</a>, si prefieres no instalar nada.</li>
-            <li><a href="https://github.com/SX110903/facesdk/releases/latest/download/Tai.AppImage">Versión para Linux</a>, en formato AppImage.</li>
+            <li><a data-download="Tai-win-Portable.zip" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai-win-Portable.zip">Versión portable para Windows</a>, si prefieres no instalar nada.</li>
+            <li><a data-download="Tai.AppImage" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai.AppImage">Versión para Linux</a>, en formato AppImage.</li>
           </ul>
         </div>
       </div>
@@ -105,10 +106,11 @@
 
         <section id="informe">
           <h2>El Informe TI</h2>
-          <p>Debajo de los mensajes está el Informe Técnico TI de reconocimiento facial, con la plantilla de la Fiscalía. Tai lo rellena con lo que ya sabe: nombre, apellido, código, fecha, la foto recortada de la ficha, su pie y las observaciones. Tú solo pones el ticket y el porcentaje de coincidencia. Tu nombre y placa se piden una vez y se recuerdan.</p>
+          <p>Debajo de los mensajes, escribe el ticket y el porcentaje de coincidencia. Tai recuerda el agente y el solicitante y rellena el Informe Técnico TI con los datos de la ficha, la foto y la fecha y hora UTC.</p>
+          <p>En <strong>Añadir observaciones</strong> puedes escribir varias líneas sobre lo que has comprobado. Salen en «Notas / corroboración», después del texto que Tai prepara con la ficha.</p>
           <figure>
-            <img src="img/ventana-informe.png" alt="Ventana del Informe TI con los botones Copiar imagen, Guardar PDF y Guardar PNG, y el informe rellenado debajo" width="900" height="1000">
-            <figcaption>La ventana del informe. Se puede cambiar cualquier texto haciendo clic encima.</figcaption>
+            <img src="img/tarjeta-informe.png" alt="Tarjeta Informe TI con el ticket, la coincidencia y una observación sobre el fotograma" width="1180" height="820" loading="lazy">
+            <figcaption>La nota escrita en la tarjeta se puede revisar en la <a href="img/ventana-informe.png">ventana del informe</a>. <a href="img/informe-ti.png">Ver el informe completo de ejemplo</a>.</figcaption>
           </figure>
           <ul>
             <li>Copiar informe lo deja como imagen en el portapapeles, para pegarlo con Ctrl+V donde lo entregues.</li>
@@ -117,20 +119,32 @@
           </ul>
         </section>
 
+        <section id="busca-y-captura">
+          <h2>Solicitud de orden de busca y captura</h2>
+          <p>Marca <strong>Es para una Búsqueda y Captura</strong> debajo del Informe TI. Tai toma el nombre y el código de la persona del informe. Escribe el número de causa, el fiscal y los hechos. La causa aparecerá también en «Investigación relacionada» del informe.</p>
+          <p>Busca los delitos por nombre o por número de artículo en el Código Penal de GTAHUB. El informe TI aparece como primera prueba. Puedes adjuntar otras con su descripción y enlace. Si la solicitud se apoya solo en el reconocimiento facial, Tai te avisa.</p>
+          <figure>
+            <img src="img/tai-solicitud.png" alt="Solicitud para la causa SADJ-2026-0101 con delitos seleccionados, el Informe TI y una prueba de vídeo" width="1180" height="1560" loading="lazy">
+            <figcaption><a href="img/solicitud-byc.png">Ver la solicitud completa de ejemplo</a>, con la firma del fiscal y el espacio que rellenará el tribunal.</figcaption>
+          </figure>
+          <p>Pulsa <strong>Guardar los dos PDF…</strong>. Tai pregunta en una sola ventana lo que falte y te avisa si los documentos identifican a personas distintas. Elige una carpeta y encontrarás dos archivos, el informe y la solicitud, cada uno en una página.</p>
+          <p>Para empezar otro caso, pulsa <strong>Nuevo documento</strong> o <kbd>Ctrl</kbd>+<kbd>N</kbd>. Si queda trabajo pendiente de copiar o guardar, Tai te pregunta antes de borrarlo.</p>
+        </section>
+
         <section id="instalar">
           <h2>Instalación</h2>
           <h3>Windows 10 y 11</h3>
           <ol>
-            <li>Pulsa <a href="https://github.com/SX110903/facesdk/releases/latest/download/Tai-win-Setup.exe">Descargar para Windows</a>.</li>
+            <li>Pulsa <a data-download="Tai-win-Setup.exe" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai-win-Setup.exe">Descargar para Windows</a>.</li>
             <li>Abre el archivo descargado. No pide permisos de administrador: Tai se instala solo para tu usuario y deja un acceso directo en el escritorio y en el menú Inicio.</li>
             <li>Al terminar, Tai se abre solo.</li>
           </ol>
           <p>La primera vez, Windows puede avisar de que «protegió su PC». Es el aviso que muestra con cualquier programa que no conoce todavía. Pulsa «Más información» y después «Ejecutar de todas formas». Si no ves el botón, baja el archivo otra vez con el navegador Edge o abre sus propiedades y marca «Desbloquear».</p>
-          <p>Si prefieres no instalar nada, baja la <a href="https://github.com/SX110903/facesdk/releases/latest/download/Tai-win-Portable.zip">versión portable</a>, descomprímela en una carpeta solo para Tai y abre Tai.exe. Se actualiza igual que la instalada.</p>
+          <p>Si prefieres no instalar nada, baja la <a data-download="Tai-win-Portable.zip" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai-win-Portable.zip">versión portable</a>, descomprímela en una carpeta solo para Tai y abre Tai.exe. Se actualiza igual que la instalada.</p>
 
           <h3>Linux</h3>
           <ol>
-            <li>Baja <a href="https://github.com/SX110903/facesdk/releases/latest/download/Tai.AppImage">Tai.AppImage</a>.</li>
+            <li>Baja <a data-download="Tai.AppImage" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai.AppImage">Tai.AppImage</a>.</li>
             <li>Dale permiso de ejecución: botón derecho sobre el archivo, Propiedades, Permisos, y marca «Permitir ejecutar el archivo como un programa».</li>
             <li>Doble clic. No se instala nada; para quitar Tai, borra el archivo.</li>
           </ol>
@@ -157,12 +171,12 @@
             <li>
               <h3>Puedes comprobar que el archivo es el publicado</h3>
               <p>La huella SHA-256 del instalador actual, igual que figura en la release:</p>
-              <p class="huella"><code data-sha>626da3a4c9ae93f43aa3c3a1030f2cc8ef26f292e0931fa783e88de042cafcf3</code></p>
+              <p class="huella"><code data-sha>8817febed41d6bebcf061a74ac0056f6abfa64156316d3ec60c1b2896c3333a7</code></p>
               <p>Si la huella que calcula tu ordenador es esta, el archivo es idéntico al publicado, byte a byte.</p>
             </li>
             <li data-virustotal-item hidden>
               <h3>Analizado por los antivirus de VirusTotal</h3>
-              <p>Cada versión pasa por los más de setenta antivirus de VirusTotal. <a data-virustotal href="https://www.virustotal.com/">Resultado del instalador actual</a>.</p>
+              <p><a data-virustotal href="https://www.virustotal.com/">Consultar el resultado publicado para este instalador</a>.</p>
             </li>
             <li>
               <h3>El código se revisa con cada cambio</h3>
@@ -171,12 +185,8 @@
           </ul>
           <p>Lo que Tai no lleva todavía es firma digital de pago, por eso Windows avisa la primera vez de que no conoce al editor. El aviso no es un análisis del programa: Windows lo muestra con cualquier instalador que no esté firmado.</p>
           <details>
-            <summary>Para comprobarlo tú mismo</summary>
-            <p>Calcular la huella del instalador en Windows, desde PowerShell en la carpeta de descargas:</p>
-            <pre>Get-FileHash .\Tai-win-Setup.exe -Algorithm SHA256</pre>
-            <p>Comprobar que lo construyó GitHub a partir del código público, con <a href="https://cli.github.com/">GitHub CLI</a> instalado:</p>
-            <pre>gh attestation verify Tai-win-Setup.exe --repo SX110903/facesdk</pre>
-            <p>Las huellas de todos los archivos de cada versión están en el archivo SHA256SUMS.txt de <a href="https://github.com/SX110903/facesdk/releases/latest">su release</a>.</p>
+            <summary>Consultar las huellas de las descargas</summary>
+            <p>Abre las <a data-download="SHA256SUMS.txt" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/SHA256SUMS.txt">sumas SHA-256 de esta versión</a>. Cada línea muestra la huella y el nombre del archivo. Para ver cómo se construyó, busca ese nombre en los <a href="https://github.com/SX110903/facesdk/attestations">certificados de procedencia de GitHub</a>.</p>
           </details>
         </section>
 
@@ -188,7 +198,7 @@
           </details>
           <details>
             <summary>¿Tai envía las capturas a algún sitio?</summary>
-            <p>No. La captura, los datos y el informe se quedan en tu ordenador. La única conexión que hace Tai es preguntar si hay una versión nueva. Puedes comprobarlo: sin conexión funciona exactamente igual.</p>
+            <p>La captura, los datos, el informe y la solicitud se quedan en tu ordenador. Tai usa internet para buscar y descargar actualizaciones.</p>
           </details>
           <details>
             <summary>Ha leído mal un dato</summary>
@@ -227,9 +237,9 @@
       <aside class="lateral">
         <div class="lateral-bloque">
           <h2>Versión actual</h2>
-          <p class="version"><span data-version>2.0.1</span></p>
+          <p class="version"><span data-version>2.1.0</span></p>
           <p>Publicada el <span data-fecha>11 de diciembre de 2026</span>.</p>
-          <p><a data-release-link href="https://github.com/SX110903/facesdk/releases/latest">Qué ha cambiado en esta versión</a></p>
+          <p><a data-release-link href="https://github.com/SX110903/facesdk/releases/tag/v2.1.0">Qué ha cambiado en esta versión</a></p>
         </div>
         <div class="lateral-bloque">
           <h2>Requisitos</h2>
@@ -249,7 +259,7 @@
     <section class="cierre">
       <div class="contenedor cierre-interior">
         <p>Tai es gratuito y de código abierto. Se descarga, se abre y ya está.</p>
-        <a class="boton" href="https://github.com/SX110903/facesdk/releases/latest/download/Tai-win-Setup.exe">Descargar para Windows</a>
+        <a class="boton" data-download="Tai-win-Setup.exe" href="https://github.com/SX110903/facesdk/releases/download/v2.1.0/Tai-win-Setup.exe">Descargar para Windows</a>
       </div>
     </section>
   </main>
